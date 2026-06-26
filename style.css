@@ -1,0 +1,61 @@
+/* Lanternway marketing/support site — calm, dark, amber. No trackers, no fonts CDN. */
+:root {
+  --water-horizon: #14323F;
+  --water-base: #0B2230;
+  --water-deep: #06141C;
+  --surface: #0F2734;
+  --hairline: #23434F;
+  --lantern: #F4B25A;
+  --lantern-bright: #FFD089;
+  --text: #F4ECDD;
+  --text-secondary: #9FB6C0;
+  --text-tertiary: #647E89;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  color: var(--text);
+  background:
+    radial-gradient(120% 60% at 50% -10%, rgba(42,79,94,0.55), transparent 60%),
+    linear-gradient(180deg, var(--water-horizon), var(--water-base) 45%, var(--water-deep));
+  background-attachment: fixed;
+  min-height: 100vh;
+  line-height: 1.6;
+}
+
+.wrap { max-width: 680px; margin: 0 auto; padding: 56px 20px 80px; }
+
+header.brand { text-align: center; margin-bottom: 40px; }
+.wordmark {
+  font-family: "New York", Georgia, "Times New Roman", serif;
+  font-size: 40px; font-weight: 500; letter-spacing: 0.3px; margin: 0;
+  color: var(--text);
+}
+.tagline { color: var(--text-secondary); margin: 6px 0 0; font-size: 17px; }
+
+h1 { font-family: "New York", Georgia, serif; font-weight: 400; font-size: 30px; margin: 0 0 12px; }
+h2 { font-size: 20px; margin: 32px 0 8px; color: var(--lantern-bright); font-weight: 600; }
+p, li { color: var(--text-secondary); }
+strong { color: var(--text); }
+a { color: var(--lantern); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.card {
+  background: rgba(15,39,52,0.92);
+  border: 1px solid var(--hairline);
+  border-radius: 20px;
+  padding: 24px 28px;
+  margin: 20px 0;
+}
+
+ul.pillars { list-style: none; padding: 0; margin: 0; }
+ul.pillars li { padding: 10px 0; border-bottom: 1px solid rgba(35,67,79,0.6); }
+ul.pillars li:last-child { border-bottom: 0; }
+
+.muted { color: var(--text-tertiary); font-size: 14px; }
+footer { text-align: center; margin-top: 48px; color: var(--text-tertiary); font-size: 14px; }
+nav.sub { text-align: center; margin: 8px 0 0; }
+nav.sub a { margin: 0 10px; font-size: 15px; }
